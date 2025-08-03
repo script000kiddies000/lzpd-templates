@@ -1,0 +1,116 @@
+# Vulnerability Database Repository .gitignore
+
+# Documentation and temporary files
+todo-repo.txt
+*.tmp
+*.temp
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Configuration files with sensitive data
+.env
+.env.local
+.env.production
+.env.staging
+config.php
+database.php
+wp-config.php
+
+# Log files
+*.log
+logs/
+error_log
+access_log
+
+# Cache and temporary directories
+cache/
+tmp/
+temp/
+.tmp/
+
+# Node.js (if using any build tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (if using any scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Security and sensitive files
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+secrets/
+private/
+
+# Development files
+*.dev
+*.test
+*.local
+
+# Build artifacts
+dist/
+build/
+out/
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Local development files
+local/
+dev/
+test-data/
+
+# Exclude specific vulnerability files if needed (uncomment if required)
+# vulnerability_database/*.yaml.bak
+# vulnerability_database/*.yaml.tmp
+
+# Keep the main vulnerability database files
+!vulnerability_database/*.yaml
+!README.md
+!changelog.md
+!contributors.md
+!version.json 

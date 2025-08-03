@@ -1,0 +1,9 @@
+{
+  "version": "2025.01.15",
+  "lastUpdated": "2025-01-15T15:30:00Z",
+  "description": "Vulnerability database version 2025.01.15 - Complete release with all 35 vulnerability templates filled",
+  "totalVulnerabilities": 35,
+  "filledVulnerabilities": 35,
+  "status": "complete",
+  "completionRate": "100%"
+}
